@@ -3,130 +3,118 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="쁘띠까 — 반려동물과 함께하는 특별한 일상">
+  <meta name="description" content="쁘띠까 — Petitcca">
   <title>쁘띠까 | Petitcca</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Infant:wght@300;400&family=Inter:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500&family=Noto+Serif+KR:wght@300;400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <div class="loader" aria-hidden="true">
+    <p class="loader-brand">Petitcca</p>
+    <div class="loader-line"><span></span></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+
   <header class="header">
     <nav class="nav">
-      <a href="#" class="logo">쁘띠까</a>
-      <ul class="nav-links">
-        <li><a href="#about">소개</a></li>
-        <li><a href="#features">특징</a></li>
-        <li><a href="#contact">연락처</a></li>
-      </ul>
-      <button class="nav-toggle" aria-label="메뉴 열기">
-        <span></span>
-        <span></span>
-      </button>
+      <a href="#" class="logo">Petitcca</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <button class="menu-btn" aria-label="메뉴"><span></span><span></span></button>
     </nav>
   </header>
 
+  <aside class="drawer" aria-hidden="true">
+    <a href="#maison">Maison</a>
+    <a href="#contact">Contact</a>
+  </aside>
+
   <main>
     <section class="hero">
-      <div class="hero-bg"></div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1555252333-9f8e92a65df0?w=1600&q=90&auto=format&fit=crop" alt="" loading="eager">
+        <div class="hero-veil"></div>
+      </div>
+
       <div class="hero-content">
-        <p class="hero-label">Petitcca</p>
-        <h1 class="hero-title">쁘띠까</h1>
-        <p class="hero-subtitle">작은 발걸음에 담긴<br>가장 큰 사랑</p>
-        <a href="#about" class="hero-cta">더 알아보기</a>
+        <p class="hero-year reveal">MMXXVI</p>
+        <h1 class="hero-title reveal">쁘띠까</h1>
+        <p class="hero-en reveal">Petitcca</p>
+        <p class="hero-tag reveal">작고, 소중한 것들을 위하여</p>
+        <div class="hero-divider reveal"></div>
+        <p class="hero-soon reveal">Coming Soon</p>
       </div>
-      <div class="hero-scroll">
+
+      <div class="hero-scroll" aria-hidden="true">
         <span>Scroll</span>
-        <div class="scroll-line"></div>
+        <div class="scroll-bar"></div>
       </div>
     </section>
 
-    <section id="about" class="about">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-text">
-            <span class="section-label">About</span>
-            <h2>반려동물과 함께하는<br>특별한 순간들</h2>
-            <p>
-              쁘띠까는 반려동물과 보호자가 더 가깝고 행복하게 지낼 수 있도록
-              돕는 모바일 서비스입니다. 일상의 소소한 기록부터 건강 관리까지,
-              사랑하는 반려 가족을 위한 모든 것을 한곳에서 만나보세요.
-            </p>
-          </div>
-          <div class="about-visual">
-            <div class="about-card">
-              <span class="card-icon">🐾</span>
-              <h3>사랑</h3>
-              <p>반려동물과의 유대를 더 깊게</p>
-            </div>
-            <div class="about-card">
-              <span class="card-icon">✨</span>
-              <h3>기록</h3>
-              <p>소중한 순간을 아름답게 남기기</p>
-            </div>
-            <div class="about-card">
-              <span class="card-icon">💚</span>
-              <h3>케어</h3>
-              <p>건강하고 행복한 반려생활</p>
-            </div>
-          </div>
+    <section class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>Petitcca — Paris — Seoul — Petitcca — Paris — Seoul — Petitcca — Paris — Seoul — </span>
+        <span>Petitcca — Paris — Seoul — Petitcca — Paris — Seoul — Petitcca — Paris — Seoul — </span>
+      </div>
+    </section>
+
+    <section id="maison" class="maison">
+      <div class="maison-grid">
+        <div class="maison-visual reveal">
+          <img src="https://images.unsplash.com/photo-1515488042361-ee00e017ddd7?w=900&q=90&auto=format&fit=crop" alt="" loading="lazy">
+        </div>
+        <div class="maison-copy reveal">
+          <span class="label">La Maison</span>
+          <h2>작은 존재를<br>위한 <em>아름다움</em></h2>
+          <p>
+            프랑스어 <em>petit</em>에서 비롯된 이름.<br>
+            쁘띠까는 섬세함과 우아함으로<br>
+            새로운 세계를 열어갑니다.
+          </p>
         </div>
       </div>
     </section>
 
-    <section id="features" class="features">
-      <div class="container">
-        <span class="section-label">Features</span>
-        <h2 class="features-title">쁘띠까가 특별한 이유</h2>
-        <div class="features-grid">
-          <article class="feature-item">
-            <div class="feature-number">01</div>
-            <h3>직관적인 디자인</h3>
-            <p>누구나 쉽게 사용할 수 있는 세련되고 깔끔한 인터페이스</p>
-          </article>
-          <article class="feature-item">
-            <div class="feature-number">02</div>
-            <h3>스마트한 관리</h3>
-            <p>반려동물의 일상과 건강 정보를 체계적으로 기록하고 관리</p>
-          </article>
-          <article class="feature-item">
-            <div class="feature-number">03</div>
-            <h3>안전한 서비스</h3>
-            <p>개인정보 보호를 최우선으로 하는 신뢰할 수 있는 플랫폼</p>
-          </article>
-        </div>
+    <section class="editorial">
+      <div class="editorial-row reveal">
+        <figure class="editorial-item editorial-tall">
+          <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=700&q=90&auto=format&fit=crop" alt="" loading="lazy">
+        </figure>
+        <figure class="editorial-item">
+          <img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=700&q=90&auto=format&fit=crop" alt="" loading="lazy">
+        </figure>
+        <figure class="editorial-item editorial-wide">
+          <img src="https://images.unsplash.com/photo-1522771930-78848d82933e?w=900&q=90&auto=format&fit=crop" alt="" loading="lazy">
+        </figure>
+      </div>
+      <p class="editorial-quote reveal">
+        <span>"</span>아이에게 전하는, 가장 아름다운 헌사<span>"</span>
+      </p>
+    </section>
+
+    <section class="launch reveal">
+      <div class="launch-inner">
+        <span class="label">Launch</span>
+        <h2>곧, 만나요</h2>
+        <p>쁘띠까의 새로운 여정이 시작됩니다.</p>
       </div>
     </section>
 
     <section id="contact" class="contact">
-      <div class="container">
-        <div class="contact-inner">
-          <span class="section-label">Contact</span>
-          <h2>문의하기</h2>
-          <p class="contact-desc">
-            쁘띠까에 대한 문의, 제안, 협업 제안을 환영합니다.<br>
-            아래 연락처로 편하게 연락해 주세요.
-          </p>
-          <div class="contact-cards">
-            <a href="mailto:contact@petitcca.com" class="contact-card">
-              <span class="contact-label">이메일</span>
-              <span class="contact-value">contact@petitcca.com</span>
-            </a>
-            <div class="contact-card">
-              <span class="contact-label">서비스</span>
-              <span class="contact-value">쁘띠까 (Petitcca)</span>
-            </div>
-          </div>
-        </div>
+      <div class="contact-inner reveal">
+        <span class="label">Contact</span>
+        <h2>쁘띠까</h2>
+        <a href="mailto:effort861@gmail.com" class="contact-email">effort861@gmail.com</a>
+        <p class="contact-note">문의 · 협업 · 제안</p>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <p class="footer-logo">쁘띠까</p>
-      <p class="footer-copy">&copy; 2026 Petitcca. All rights reserved.</p>
-    </div>
+    <span class="footer-brand">Petitcca</span>
+    <p>&copy; 2026 Petitcca. All rights reserved.</p>
   </footer>
 
   <script src="script.js"></script>
